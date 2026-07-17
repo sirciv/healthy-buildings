@@ -1,0 +1,283 @@
+
+<!doctype html>
+<html lang="en" class="view html5-player">
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+
+    <!-- BEGIN CUSTOM HEAD HTML -->
+    <!-- END CUSTOM HEAD HTML -->
+
+        <base id="cerosBase">
+
+        <script type="text/javascript">
+            (function () {
+                var locationWithNoQuery = document.location.href.split('?')[0].split('#')[0];
+                locationWithNoQuery = locationWithNoQuery.replace(/[><\(\)'"]/g,'');
+
+                if (document.location.pathname.match(/\.html$/)) {
+                    window.cerosBaseUrl = locationWithNoQuery.replace(/[^\/]*\.html$/, '');
+                } else {
+                    window.cerosBaseUrl = locationWithNoQuery.replace(/(\/p|\/page)\/[a-z0-9-]*\/?$/, '/');
+                }
+
+                document.getElementById('cerosBase').href = window.cerosBaseUrl;
+            })();
+        </script>
+
+
+        <script
+            type="text/javascript"
+            src="assets/ajax/libs/jquery/3.5.1/jquery.min.js"
+            integrity="sha384-ZvpUoO/+PpLXR1lu4jmpXWu80pZlYUAfxl5NsBMWOEPSjUn/6Z/hRTt8+pR6L4N2"
+            crossorigin="anonymous"
+        >
+        </script>
+
+    <script
+        type="text/javascript"
+        src="assets/webfont-1.6.3.js"
+        integrity="sha384-kQVYcp73Z7mvY2x3q7xBfpTuS6aJIHGim/OtvzZUbwB1z0ewAfxXJkgf1187hS/j"
+        crossorigin="anonymous"
+    >
+    </script>
+
+
+    <script type="text/javascript">
+        window.cerosContext = {
+        viewAssetsDomain    : '',
+            publicAssetsBaseUrl: 'assets/',
+            faviconUrl: '',
+            isEmbedded: top != window,
+            isVanityDomain: location.hostname !== 'view.ceros.com',
+            previewMode: false,
+            logging: {
+            emitDevWarnings : false,
+                modes: {
+                        'debug': false,
+                        'info': false,
+                        'warn': true,
+                        'error': true
+                }
+            },
+            usePageSlugsInNavigation: false,
+            usePreviewBanner: false,
+            useDocumentLoadingSpinner: true,
+            analyticsApplicationKey: 'player',
+            analyticsMaxDwellTime: 1800,
+            analyticsUrl: '',
+            apiVersion: 'v1',
+            revalidateWithCore: false,
+
+            ajaxCaching: true,
+        mediaDomainMap: null,
+            rollbarPlayerAccessKey: '5a0bfa1f72824a2eaef56e175f59ba24',
+            deploymentName: 'prod',
+            appVersion: 'release.8.14.101.7be6494903175ae06c60d5cfd0dcf266554ee4da',
+            rollbarMaxItems: 5,
+        isExported: true,
+            isStudio: false,
+
+            openGraphUrl: '',
+            accountSlug: 'dar-group',
+        gracePeriodExpired  : 9007199254740991 < Date.now() / 1000,
+            appSlug: 'insights-test-healthy-buildings',
+            issueAliasSlug: 'healthy-building',
+            issue: {"id":"1041028","project":"151055","wipExperienceVersion":"4458291","publishedExperienceVersion":"4469889","primaryIssueAlias":1468103,"lastUnpublishedByMember":null,"vanityDomain":null,"slug":"experience-673e1191caed4","name":"Healthy Building","status":"published","creationDate":"2024-11-20T16:42:57.000Z","lastModifiedDate":"2025-01-15T18:49:28.000Z","deletionDate":null,"firstPublishedDate":"2024-11-21T18:28:14.000Z","createdByMemberId":"54553","firstPageThumbnailUrl":"\/\/media.ceros.com\/dar-group\/studio-thumbnails\/page-673e1190006a8.jpg","importShared":false,"lastPublishedDate":"2024-11-25T20:32:47.000Z","lastModifiedByMemberId":"59434","lastPublishedByMemberId":"54552","passwordProtected":false,"auth0UserId":null,"isTemplate":false,"templateSubtitle":null,"templateThumbnailUrl":null,"htmlLanguage":"en","lastUnpublishedDate":null,"resourceId":"673e1191-cd307bc67e29b","isSsoProtected":false,"markupId":null,"origin":"inspire_modal","partner":null,"isSparkExperience":false,"sparkExperienceId":null,"title":"Healthy Building"},
+            docVersion: {"id":"4469889","experience":"1041028","committedByMember":"54552","slug":"experience-version-6744deeecca7d","loadLowRes":true,"googleAnalyticsId":null,"committedJsonUrl":"http:\/\/media.ceros.com\/dar-group\/doc-version-json\/v11\/experience-version-6744deeecca7d.js","themingBackgroundImageUri":null,"seoTitleKeywords":"healthy sustainable building materials","seoMetaKeywords":"","seoMetaDescription":"When choosing building materials for new construction or remodels, designers can specify products that support human and environmental health.","canonicalUrlOverride":"","editorPagesManifest":[{"uri":"\/v1\/account\/dar-group\/pages\/page-6744deeecca8c","initiallyDisabled":false,"overrides":{"mobile":{"initiallyDisabled":false}},"thumbnail":"https:\/\/media.ceros.com\/dar-group\/page-thumbnails\/2024\/11\/25\/fa813b44d6a0e1862dbd0c4c90362259\/page-thumbnail.jpg?imageOpt=1&crop=870,544,x0,y0"}],"cdeExportUrl":null,"exportAppVersion":null,"creationDate":"2024-11-25T20:32:47.000Z","modificationDate":"2024-11-25T20:32:47.000Z","publishedDate":"2024-11-25T20:32:46.000Z","unsupportedBrowserRedirectUrl":"","ogTitle":"","ogDescription":"","ogImageUrl":null,"twitterTitle":"","twitterDescription":"","twitterImageUrl":null,"twitterHandle":"","lazyLoading":false,"tarExportUrl":null,"pageNamesInTitle":false,"mainContentLinkText":null,"textMode":"paragraph","zoomControlsEnabled":true,"requireUserConsentForAnalytics":0,"integrateWithCmp":0,"editableContentCount":0,"adminEditable":true,"textComponentType":"text_plus","editorMode":"some","lineHeightCompatibility":"use_baseline_offset","playerServerSideRendering":"no_player_server_side_rendering","seoMode":"embed","editorPublishingDisabled":0,"improvedBlendingModeLayering":0,"excludeChromeFromBlurFix":0,"resourceId":"68d5546c-pca051f4a5468","flexIssueAliasSlug":null,"layoutSettings":{"layoutPrimarySetting":"device-type","maxTabletWidthBreakpoint":1280,"maxMobileWidthBreakpoint":800,"deviceTypeMissingVariantFallback":"desktop"},"carousel":{"enabled":false,"autoTransition":false,"autoTransitionDelay":"5"},"theming":{"arrowsEnabled":false,"swipeEnabled":false,"menuEnabled":false,"backgroundColor":"#000000","menuFgColor":"#FFFFFF","menuBgColor":"#000000","backgroundImage":null}},
+            fontManifest: {"Google|Inter|400|normal":{"familyName":"Inter","familyGuid":"Google|Inter","fontWeight":400,"fontStyle":"normal","unitsPerEm":2048,"ascent":1638,"variantGuid":"Google|Inter|400|normal","variantName":"Normal","cssFamilyName":"Inter","api":"Google"},"FontPlusUploaded|14438cec-3321-11ef-aa27-1295aa3866fd":{"familyName":"PW Centra No2 Extrabold","familyGuid":"FontPlusUploaded|14433d03-3321-11ef-aa27-1295aa3866fd","fontWeight":400,"fontStyle":"normal","unitsPerEm":1000,"ascent":1000,"variantGuid":"FontPlusUploaded|14438cec-3321-11ef-aa27-1295aa3866fd","variantName":"Normal Regular","cssFamilyName":"PW Centra No2 -9ee870d10360f917","cssFileURL":"fonts\/0ad667084ec73fe3af59ee499c5b8875\/PW%2BCentra%2BNo2%2B-9ee870d10360f917.css","api":"FontPlusUploaded","woffFileURL":null},"FontPlusUploaded|498a7422-3322-11ef-aa27-1295aa3866fd":{"familyName":"PW Centra No2 Extrabold","familyGuid":"FontPlusUploaded|14433d03-3321-11ef-aa27-1295aa3866fd","fontWeight":400,"fontStyle":"normal","unitsPerEm":1000,"ascent":1000,"variantGuid":"FontPlusUploaded|498a7422-3322-11ef-aa27-1295aa3866fd","variantName":"Italic","cssFamilyName":"PW Centra No2 -d5d8ef92eaf1597f","cssFileURL":"fonts\/ebc0f910a623c3383cce87ed487d40c0\/PW%2BCentra%2BNo2%2B-d5d8ef92eaf1597f.css","api":"FontPlusUploaded","woffFileURL":null},"FontPlusUploaded|5f26f9ea-3321-11ef-aa27-1295aa3866fd":{"familyName":"PW Centra No2 Medium","familyGuid":"FontPlusUploaded|5f26ac81-3321-11ef-aa27-1295aa3866fd","fontWeight":400,"fontStyle":"normal","unitsPerEm":1000,"ascent":1000,"variantGuid":"FontPlusUploaded|5f26f9ea-3321-11ef-aa27-1295aa3866fd","variantName":"Italic","cssFamilyName":"PW Centra No2 -97d45d8baac929c5","cssFileURL":"fonts\/81b1719442f19bfd3211c429f69c22ea\/PW%2BCentra%2BNo2%2B-97d45d8baac929c5.css","api":"FontPlusUploaded","woffFileURL":null},"FontPlusUploaded|672c702a-3321-11ef-aa27-1295aa3866fd":{"familyName":"PW Centra No2 Medium","familyGuid":"FontPlusUploaded|5f26ac81-3321-11ef-aa27-1295aa3866fd","fontWeight":400,"fontStyle":"normal","unitsPerEm":1000,"ascent":1000,"variantGuid":"FontPlusUploaded|672c702a-3321-11ef-aa27-1295aa3866fd","variantName":"Normal Regular","cssFamilyName":"PW Centra No2 -34b808a56c48701c","cssFileURL":"fonts\/27d93e234b45d5b195ab14b57232af80\/PW%2BCentra%2BNo2%2B-34b808a56c48701c.css","api":"FontPlusUploaded","woffFileURL":null}},
+        whiteLabeling   : true,
+        isTrialAccount      : false,
+        allowCommerceIntegration  : false,
+        allowEmbeddedPlayerSdk    : true,
+        allowAdaptiveLayouts: true,
+            commerceSettings: {
+            panelWidth      : null,
+            panelHeight     : null,
+                productUrl: '',
+                shoppingCartUrl: '',
+            },
+                themeObj: {
+                arrowsEnabled    : false,
+                swipeEnabled     : false,
+                menuEnabled      : false,
+                    menuFgColor: '#FFFFFF',
+                    menuBgColor: '#000000',
+                    menuHoverOpacity: 0.6,
+                    backgroundColor: '#000000',
+                backgroundImage  :
+                        null
+
+                },
+            googleFontUrl: '',
+            featureFlags: {"Password Protected Experiences":false,"Getty Image Integration":false,"Getty Video Integration":false,"Accessibility":false,"(BETA) Protected Preview":false,"Cookie Compliance":true,"Position Interactions":true,"Editor":true,"New Text Tool":true,"Studio API":false,"SSO Protected Experiences":false,"Studio Redesign":true,"(New Text Tool) List And Bullets":false,"(New Text Tool) Subscript And Superscript":false,"(New Text Tool) Html Element":true,"(New Text Tool) Object States":false,"(New Text Tool) Spellcheck":false,"Editor for Creators":false,"Remove window.eval":true,"Editor Image Crop And Resize":true,"Editor Debug Mode":false,"Improved Team Management":true,"(New Text Tool) Columns":true,"Open in MarkUp":true,"Create Account from Login":true,"Individual Accounts":true,"New Text Tool Experience Converter (requires New Text Tool)":true,"Studio Lite":true,"Intercom Support Chat":true,"Editor Sign Up":true,"Beamer":true,"Showcase Experience":false,"Component Library":true,"SDR Editor Invite":false,"Force Protected Experiences":false,"Request Feedback":false,"PLG Account Creation":true,"Home Screen":true,"Seismic Integration":false,"New Selection Behavior":true,"AI Features":true,"Experience Sharing":true,"Show Import Design Files":true,"Player Server Side Rendering":false,"Floating Toolbar":true,"Getty Library Integration":false,"Use Embed Modal":true,"Onboarding":true,"Use Modern IpadOS Scrolling":true,"Allow importing PDF design files":true,"Hubspot Styling":false,"Asset Library - Ceros Assets":true,"Spark Experiences in Admin":true,"Export PDF":true,"New Selection Behavior - Mouse Up":false,"New Text Data Model Change":false,"Convert Experiences to Spark":false,"Folders":true,"New Variant Layouts":false,"Use JWTs":true,"Flex in Admin UI v2":true,"Organization Assets":false,"Stabilize Stroke in Object States":false,"Full Width Browser Scaling Fix":false,"Rest API: Embed Codes":true,"Pinned Hover Area Interaction Fix":false,"Disable Flex User Access Toggle":true,"Rest API: Media Metadata":true,"Chartblocks":false,"Flex AI Feature":false,"Rest API: Upload Policy":false,"Admin In Isolation":false,"Flex Ad in Admin":false,"Vanity Domains Polish":true,"Rest API: Video Transcoding":false,"Rest API: Background removal":true,"Rest API: Getty":true,"Appcues":true,"Rest API: Organizations":true,"Studio to Flex Copy":true,"Flex AI Experience Rebrand":false,"Flex AI Text to Video":false,"Rest API: Asset Library":true,"Rest API: Update Template":false,"Experience Report":true,"Rest API: Template Types":true,"Rest API: Vanity Domain":false,"Rest API: Organization Domains":true,"Vanity Domain Default Experience Fallback":false,"Rest API: Feature Flags":false,"API Tokens":false,"Flex Only Account":false,"Rest API: Global Templates":false,"Flex PLG Account":false,"Experience Tags and Categories":false,"Rest API: Share Modal":false,"Flex AI Billing":false,"Rest API: Accounts":false,"Rest API: Experience Exports":false,"Rest API: Folders":false,"Rest API: Templates":false},
+            analyticsTrackers: {
+                cerosPlayerTracker: {enabled: true },
+                googleAnalyticsTracker: {"enabled":false},
+                googleTagManagerTracker: {"enabled":false},
+                marketoTracker: {enabled: false, accountId: '' },
+                eloquaTracker: {enabled: false, siteId: '', cookieDomain: ''},
+                universalAnalyticsTracker: {enabled: false }
+            },
+
+        
+            useOptimizedJs: true,
+        };
+    </script>
+
+    <!--
+      DISPLAY SETTINGS
+    -->
+        <meta name="viewport"
+                  content="width=device-width, initial-scale=1.0, minimum-scale=1.0"/>
+    <meta name="apple-mobile-web-app-capable" content="yes">
+
+    <meta name="monitor-signature" content="monitor:player:html5"/>
+
+    <title>Healthy Building healthy sustainable building materials</title>
+
+
+
+        <meta name="description" content="When choosing building materials for new construction or remodels, designers can specify products that support human and environmental health."/>
+
+            <meta name="robots" content="noindex, nofollow"/>
+            <meta name="googlebot" content="indexifembedded"/>
+
+    <meta property="og:title" content="Healthy Building"/>
+        <meta property="og:image" content="media/fa813b44d6a0e1862dbd0c4c90362259/page-thumbnail.jpg"/>
+    <meta property="og:description" content=""/>
+    <meta property="og:url" content=""/>
+    <meta property="og:type" content="website"/>
+
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Healthy Building">
+    <meta name="twitter:description" content="">
+        <meta name="twitter:image" content="media/fa813b44d6a0e1862dbd0c4c90362259/page-thumbnail.jpg">
+
+    <script language="Javascript" id="docversion-request-script">
+        window.docVersionRequest = window.jQuery.ajax({
+            url           : "media/experience-version-6744deeecca7d.js",
+            dataType      : 'jsonp',
+            jsonp         : false, 
+            cache         : true,  
+            jsonpCallback : "loadDocVersion_v1_account_dar_group_document_versions_experience_version_6744deeecca7d",
+            success       : window.jQuery.noop 
+        });
+    </script>
+
+    <!--
+      FONTS
+    -->
+
+
+    
+
+
+    <!-- BEGIN FAVICON -->
+    <!-- END FAVICON -->
+
+    <script type="text/javascript">
+        window.cerosPlayerLoadStart = new Date();
+    </script>
+
+    <!--
+        Although the player itself no longer uses requirejs, users can still use requirejs with
+        the SDK. Therefore, we need to continue including it here... for now...
+    -->
+    <script
+        type="text/javascript"
+        src="assets/player/shared/libs/require/require-min.b03b66057d7df9b2cc9aa9c4c18aa569.js"
+        integrity="sha384-rH/J/VIetVJaWayhJ86b8lksGVJhUElxg9z9Y9OolMJqV4T70NX7Sp4smPbMzv0R"
+        crossorigin="anonymous"
+    >
+    </script>
+
+    <script
+        type="text/javascript"
+        async
+        charset="UTF-8"
+        src="assets/player/applications/html5-player/bootstrap-optimized.d24c05f66460bc8111c8ef6b36dda725.js"
+        integrity=""
+        crossorigin="anonymous"
+    >
+    </script>
+
+    <link
+        rel="stylesheet"
+        type="text/css"
+        href="assets/player/applications/html5-player/css/html5-player.f1c9752bdb20452cb9ce067cc5a32141.css"
+        integrity=""
+        crossorigin="anonymous"
+    />
+
+    <style>
+        body {
+            background-color: #000000;
+        }
+
+        body:-ms-fullscreen::-ms-backdrop {
+            background-color: #000000;
+        }
+    </style>
+
+</head>
+<body>
+
+
+
+
+    <noscript>
+        
+            <div class="page"><img src="media/35c34e62af041ded6b9cf97a06635a50/18879-n39-01-01-full.png" alt=""  class="image-component"/>
+<p class="text-plus-component">Water Pipes</p>
+<p class="text-plus-component">Specify copper pipe, which typically has the least impact, especially when it’s recycled copper. Avoid lead solders and don’t use copper if your water has a low pH; acidic water can corrode copper and ingesting high levels of copper has been linked to liver and kidney damage. In this case, use polypropylene (PP), high-density polyethylene (HDPE), or polyethylene of raised temperature (PE-RT).</p>
+<img src="media/b87e83e07ad2716906a70b638cd44e3e/asset-10-full.png" alt=""  class="image-component"/>
+<img src="media/98ce02aa787a71ca777a7964c17d1ad6/asset-6-full.png" alt=""  class="image-component"/>
+<p class="text-plus-component">Countertops</p>
+<p class="text-plus-component">Choose countertops that don’t require sealing and minimize plastic, such as quartz, dense granite, ceramic tile, and porcelain slabs. Engineered stone has some drawbacks, for example it can release dangerous silica dust in the air when cut, but it’s still preferable to plastic laminate or sealed stone countertops.</p>
+<img src="media/b87e83e07ad2716906a70b638cd44e3e/asset-10-full.png" alt=""  class="image-component"/>
+<img src="media/98ce02aa787a71ca777a7964c17d1ad6/asset-6-full.png" alt=""  class="image-component"/>
+<p class="text-plus-component">Walls</p>
+<p class="text-plus-component">Select drywall made with natural gypsum (avoids mercury releases during manufacturing) and whenever possible avoid mold inhibitors. Paints made from lime and mineral silicate, two naturally occurring materials, are the best choices because they reduce or avoid plastic and hazardous additives found in standard acrylic paints. A good second choice is a water-based acrylic or latex paint with low-VOC content and low-VOC emissions. Non-combustible sodium silicate caulk is the best option among firestopping materials, which are used to slow the spread of fire within walls.</p>
+<img src="media/b87e83e07ad2716906a70b638cd44e3e/asset-10-full.png" alt=""  class="image-component"/>
+<img src="media/98ce02aa787a71ca777a7964c17d1ad6/asset-6-full.png" alt=""  class="image-component"/>
+<p class="text-plus-component">Insulation</p>
+<p class="text-plus-component">Pick insulation made from natural materials, including cork, cellulose, wool, and recycled fabric. Fiberglass and mineral wool are also generally good choices, though it’s best to choose unfaced and formaldehyde-free options.</p>
+<img src="media/b87e83e07ad2716906a70b638cd44e3e/asset-10-full.png" alt=""  class="image-component"/>
+<img src="media/98ce02aa787a71ca777a7964c17d1ad6/asset-6-full.png" alt=""  class="image-component"/>
+<img src="media/98ce02aa787a71ca777a7964c17d1ad6/asset-6-full.png" alt=""  class="image-component"/>
+<p class="text-plus-component">Foundation</p>
+<p class="text-plus-component">Make use of bentonite sheet waterproofing. If bentonite does not work for your application, consider crystalline waterproofing or non-PVC thermoplastic sheet waterproofing. </p>
+<img src="media/b87e83e07ad2716906a70b638cd44e3e/asset-10-full.png" alt=""  class="image-component"/>
+<p class="text-plus-component">Flooring</p>
+<p class="text-plus-component">Use plant- or mineral-based flooring options whenever possible such as natural linoleum, unfinished concrete, ceramic tile, wood, and cork.</p>
+<img src="media/b87e83e07ad2716906a70b638cd44e3e/asset-10-full.png" alt=""  class="image-component"/>
+<img src="media/98ce02aa787a71ca777a7964c17d1ad6/asset-6-full.png" alt=""  class="image-component"/>
+<p class="text-plus-component">Acoustic Ceilings</p>
+<p class="text-plus-component">Prioritize natural materials like wool, fiberglass, mineral wool, and cementitious wood fiber. Ask your supplier to provide formaldehyde-free options. </p>
+<img src="media/b87e83e07ad2716906a70b638cd44e3e/asset-10-full.png" alt=""  class="image-component"/>
+<img src="media/98ce02aa787a71ca777a7964c17d1ad6/asset-6-full.png" alt=""  class="image-component"/>
+<p class="text-plus-component">Roofing</p>
+<p class="text-plus-component">Opt for either Thermoplastic polyolefin (TPO) or ethylene propylene diene monomer (EPDM) membranes, which are made with fewer hazardous chemicals than other product types, including PVC. For fireproofing roof decks and other structural elements, use gypsum or Portland cement-based spray fire protection. </p>
+<img src="media/b87e83e07ad2716906a70b638cd44e3e/asset-10-full.png" alt=""  class="image-component"/>
+<img src="media/98ce02aa787a71ca777a7964c17d1ad6/asset-6-full.png" alt=""  class="image-component"/>
+<p class="text-plus-component">Cabinetry and Doors </p>
+<p class="text-plus-component">Go for solid wood. A second-best choice is plywood, but make sure the binder used to make it does not contain formaldehyde. Select water-based, factory-applied finishes for solid wood cabinetry and doors, and polyurethane foam tape for sealing perimeter joints around doors.</p>
+<img src="media/b87e83e07ad2716906a70b638cd44e3e/asset-10-full.png" alt=""  class="image-component"/>
+<img src="media/98ce02aa787a71ca777a7964c17d1ad6/asset-6-full.png" alt=""  class="image-component"/>
+<img src="media/b87e83e07ad2716906a70b638cd44e3e/asset-10-full.png" alt=""  class="image-component"/></div>
+    </noscript>
+
+
+<div id="main"></div>
+<div id="backgroundContainer"></div>
+
+
+    <!-- BEGIN CUSTOM HTML -->
+    
+    <!-- END CUSTOM HTML -->
+
+
+
+    <div id="page-transition-aria-live" class="sr-only" aria-live="assertive"></div>
+</body>
+</html>
