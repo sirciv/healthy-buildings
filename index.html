@@ -217,15 +217,21 @@
         body:-ms-fullscreen::-ms-backdrop {
             background-color: #000000;
         }
-        
+    
         html, body {
-            height: 100%;
-            overflow: hidden;
-            overscroll-behavior: none;
-            -webkit-overflow-scrolling: auto;
-            margin: 0;
+            height: 100%; 
+            overflow: hidden; 
+            margin: 0; 
             padding: 0;
+            position: fixed; width: 100%;
         }
+        
+        #main, #main > *, #backgroundContainer {
+            overflow: hidden !important;
+            -webkit-overflow-scrolling: auto !important;
+            overscroll-behavior: none !important;
+            touch-action: none !important;
+       }
     </style>
 
 </head>
